@@ -34,4 +34,4 @@ A reusable GitHub Action that generates podcast RSS feeds from YAML metadata. Bu
 ## Connect
 
 
-[LinkedIn](https://linkedin.com/in/samuelaberenika) · [GitHub](https://github.com/samuelaberenika)
+[LinkedIn](https://linkedin.com/in/samuelaberenika) 
