@@ -18,6 +18,9 @@ I enjoy building useful software, automating repetitive tasks, and understanding
 ### [PhishFree](https://github.com/samuelaberenika/phishfree)
 A browser-based phishing awareness training app with realistic email scenarios, multiple categories and difficulty levels, and immediate learning feedback. Scores are stored locally in the browser.
 
+### [reel2text](https://github.com/samuelaberenika/reel2text)
+A free tool that uses commands that turn Instagram Reels or TikToks into a transcripts on your own machine.
+
 ### [MealsOnWheels](https://github.com/samuelaberenika/mealsonwheels)
 A full-stack registration platform built for the Saint Vincent de Paul Society. It digitises beneficiary and partner registration, application review, and approval workflows that were previously handled on paper.
 
