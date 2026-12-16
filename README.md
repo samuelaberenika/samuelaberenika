@@ -120,7 +120,3 @@ Sites I designed and built for organisations and small businesses, from the page
 
 - **AWS Certified Cloud Practitioner** (Amazon Web Services)
 - **Career Essentials in GitHub Professional Certificate** (GitHub)
-
-<p align="center">
-  <a href="https://linkedin.com/in/samuelaberenika">linkedin.com/in/samuelaberenika</a> · United Kingdom
-</p>
