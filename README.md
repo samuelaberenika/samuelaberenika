@@ -99,17 +99,12 @@ Sites I designed and built for organisations and small businesses, from the page
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
   <a href="https://famas-website-kappa.vercel.app"><img src="assets/client-famas.webp" width="100%" alt="FAMAS Geoservices Solutions CIC website"></a>
   <p><b>FAMAS Geoservices Solutions CIC</b> · <a href="https://famas-website-kappa.vercel.app">visit</a><br>
   Training, field trips and consultancy for geoscientists. The aim was to explain what the organisation offers and take a visitor from a course or a trip through to an enquiry. There is a trips and events section, an EN/FR/PT language switch (a placeholder for now, with no translated pages yet), and social embeds that ask before they track.</p>
 </td>
-<td width="33%" valign="top">
-  <a href="https://famas-integrated.vercel.app"><img src="assets/client-famas-integrated.webp" width="100%" alt="FAMAS Integrated Geo-services Limited website"></a>
-  <p><b>FAMAS Integrated Geo-services Ltd</b> · <a href="https://famas-integrated.vercel.app">visit</a><br>
-  Environmental and geological services across the UK, Nigeria and West Africa. The aim was to make a broad technical offer readable, so training, projects and contact read as one offer, and each enquiry reaches the right service.</p>
-</td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
   <a href="https://www.plymouthjollofkitchen.org/"><img src="assets/client-jollof.webp" width="100%" alt="Plymouth Jollof Kitchen website"></a>
   <p><b>Plymouth Jollof Kitchen</b> · <a href="https://www.plymouthjollofkitchen.org/">visit</a><br>
   A West African kitchen in Devon. The aim was to put the menu, gallery and reviews in one place and give people a way to book for events and catering, instead of calling the kitchen during service.</p>
