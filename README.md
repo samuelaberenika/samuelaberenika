@@ -59,8 +59,8 @@ Most of what follows is mine end to end — the data model, the interface, the d
 </td>
 <td width="50%" valign="top">
   <a href="https://github.com/samuelaberenika/quickhomesearch"><img src="https://github-readme-stats.vercel.app/api/pin/?username=samuelaberenika&repo=quickhomesearch&theme=transparent&hide_border=true&description_lines_count=3&card_width=520&title_color=0F766E&text_color=4A5A70&icon_color=0F766E" width="100%" alt="Quick Home Search repository card"></a>
-  <p><b>Quick Home Search</b> · <a href="https://quickhomesearch.vercel.app">demo</a> · <a href="https://github.com/samuelaberenika/quickhomesearch">code</a><br>
-  Search UK student accommodation by area, then jump straight to the booking site with your dates filled in. It finds places over OpenStreetMap — no scraping, no API keys, no listings database to keep fresh.</p>
+  <p><b>Quick Home Search</b> · <a href="https://quickhomesearch.vercel.app">live</a> (passcode-gated) · <a href="https://github.com/samuelaberenika/quickhomesearch">code</a><br>
+  Search UK accommodation by area — hotels, apartments, hostels, guest houses — then jump straight to the booking site with your dates filled in. It finds places over OpenStreetMap: no scraping, no API keys, no listings database to keep fresh.</p>
   <p><sub>TypeScript · Next.js · OpenStreetMap</sub></p>
 </td>
 </tr>
@@ -79,7 +79,7 @@ I design and build small sites for local businesses and organisations, from the 
 <td width="50%" valign="top">
   <a href="https://famas-website-kappa.vercel.app"><img src="assets/client-famas.webp" width="100%" alt="FAMAS Geoservices Solutions CIC website"></a>
   <p><b>FAMAS Geoservices Solutions CIC</b> · <a href="https://famas-website-kappa.vercel.app">visit site</a><br>
-  Training, field trips and consultancy for geoscientists. Trilingual content, a trips and events section, and social embeds that ask before they track you.</p>
+  Training, field trips and consultancy for geoscientists. A trips and events section, an EN/FR/PT language switch (a placeholder for now — no translated pages yet), and social embeds that ask before they track you.</p>
 </td>
 <td width="50%" valign="top">
   <a href="https://famas-integrated.vercel.app"><img src="assets/client-famas-integrated.webp" width="100%" alt="FAMAS Integrated Geo-services Limited website"></a>
