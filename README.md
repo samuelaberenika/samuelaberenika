@@ -58,7 +58,7 @@ Most of what follows is mine end to end — the data model, the interface, the d
   <p><sub>HTML · CSS · JavaScript · serverless deploy</sub></p>
 </td>
 <td width="50%" valign="top">
-  <a href="https://github.com/samuelaberenika/quickhomesearch"><img src="https://github-readme-stats.vercel.app/api/pin/?username=samuelaberenika&repo=quickhomesearch&theme=transparent&hide_border=true&description_lines_count=3&card_width=520&title_color=0F766E&text_color=4A5A70&icon_color=0F766E" width="100%" alt="Quick Home Search repository card"></a>
+  <a href="https://quickhomesearch.vercel.app"><img src="assets/work-quickhomesearch.webp" width="100%" alt="Quick Home Search — the search page, results beside a map"></a>
   <p><b>Quick Home Search</b> · <a href="https://quickhomesearch.vercel.app">live</a> (passcode-gated) · <a href="https://github.com/samuelaberenika/quickhomesearch">code</a><br>
   Search UK accommodation by area — hotels, apartments, hostels, guest houses — then jump straight to the booking site with your dates filled in. It finds places over OpenStreetMap: no scraping, no API keys, no listings database to keep fresh.</p>
   <p><sub>TypeScript · Next.js · OpenStreetMap</sub></p>
@@ -132,21 +132,6 @@ I design and build small sites for local businesses and organisations, from the 
   <img src="https://img.shields.io/badge/Vercel-0B0F14?style=flat-square&logo=vercel&logoColor=white" alt="Vercel">
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux">
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
-</p>
-
-### Activity
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=samuelaberenika&show_icons=true&hide_border=true&theme=transparent&title_color=5EEAD4&text_color=9FB0C4&icon_color=5EEAD4&rank_icon=github">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=samuelaberenika&show_icons=true&hide_border=true&theme=transparent&title_color=0F766E&text_color=4A5A70&icon_color=0F766E&rank_icon=github">
-    <img src="https://github-readme-stats.vercel.app/api?username=samuelaberenika&show_icons=true&hide_border=true&theme=transparent&title_color=0F766E&text_color=4A5A70&icon_color=0F766E&rank_icon=github" height="180" alt="GitHub statistics">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=samuelaberenika&layout=compact&langs_count=8&hide_border=true&theme=transparent&title_color=5EEAD4&text_color=9FB0C4">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=samuelaberenika&layout=compact&langs_count=8&hide_border=true&theme=transparent&title_color=0F766E&text_color=4A5A70">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=samuelaberenika&layout=compact&langs_count=8&hide_border=true&theme=transparent&title_color=0F766E&text_color=4A5A70" height="180" alt="Most used languages">
-  </picture>
 </p>
 
 ### Certifications
